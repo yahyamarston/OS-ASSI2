@@ -1,0 +1,13 @@
+Lab 5 Answers - CSE233
+
+1. Code Examples and What They Do:
+- process_creation.c: It use fork() to create a new child process. If fork() return 0 it is the child, if bigger than 0 it is the parent, and -1 mean it failed. Both print there PID using getpid().
+- file1.c & file2.c (output_program): file1.c have hello() function and file2.c have main() that call it. gcc compile and connect both files together into one program.
+- simple_program.c: It just print "This is a simple program." and we use ldd to see the shared libaries it need when running.
+- Shell commands: sleep 300 & run in background, jobs show it, kill &lt;PID&gt; stop it, and kill -STOP / kill -CONT pause and resume it.
+
+2. Job of the Linker:
+The linker combine all object files and libraries into one executable file. It connect function calls to their real code (like hello() or printf) and fix memory addresses.
+
+3. Job of the Loader:
+The loader is part of the OS. It put the executable file from disk into the RAM, give it memory space, load shared libaries, and start running the program.
